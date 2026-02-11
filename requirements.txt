@@ -60,7 +60,7 @@ packaging==25.0
     #   matplotlib
 pandas==2.3.2
     # via htn-2025-techtalk (pyproject.toml)
-pillow==11.3.0
+pillow==12.1.1
     # via matplotlib
 pydantic==2.11.7
     # via cohere
